@@ -1,0 +1,179 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Royal Portfolio</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body id="body">
+
+    <!-- Header -->
+    <header>
+        <nav class="navbar">
+            <h1 class="logo"><span id="portfolio-text">My Portfolio</span></h1>
+            <ul class="nav-links">
+                <li><a href="#about" class="nav-link">About</a></li>
+                <li><a href="#skills" class="nav-link">Skills</a></li>
+                <li><a href="#projects" class="nav-link">Projects</a></li>
+                <li><a href="#contact" class="nav-link">Contact</a></li>
+            </ul>
+            <button id="themeBtn" class="theme-btn">Light Mode</button>
+        </nav>
+    </header>
+
+    <!-- About Section -->
+    <section id="about" class="section">
+        <h2>About Me</h2>
+        <div class="about-container">
+            <img src="WhatsApp Image 2025-11-28 at 6.14.53 PM.jpeg" alt="Profile" class="profile-img">
+            <p>
+                Hi!This is Taha. I am a passionate web developer, designer, and trainer. I focus on building intuitive, beautiful, and efficient digital solutions. My experience in UI/UX, web development, video editing, and coaching enables me to deliver projects with precision and creativity. I strive to merge functionality with aesthetic design to produce impactful solutions.
+                <span id="typing"></span>
+            </p>
+        </div>
+    </section>
+
+    <!-- Skills Section -->
+    <section id="skills" class="section">
+        <h2>Skills</h2>
+        <div class="skills-grid">
+            <div class="skill-card">UI/UX</div>
+            <div class="skill-card">Web Development</div>
+            <div class="skill-card">Video Editing</div>
+            <div class="skill-card">Coaching & Training</div>
+        </div>
+    </section>
+
+    <!-- Projects Section -->
+    <section id="projects" class="section">
+        <h2>Projects</h2>
+        <div class="projects-grid">
+            <div class="project-card" style="background-image:url('https://www.google.com/search?sca_esv=72036be1bbdfeeb3&sxsrf=AE3TifMABtz5j76wfI47wr3NO9PUhJp_BA:1764335223106&udm=2&fbs=AIIjpHxU7SXXniUZfeShr2fp4giZ1Y6MJ25_tmWITc7uy4KIeoJTKjrFjVxydQWqI2NcOha3O1YqG67F0QIhAOFN_ob1xGdzU5Cnyn-oUzTul2B5TXRzAeIy3FI7wzggwHPeZE5cVxJF3TSy6VJy__A91WVw8jso2MVzslHtne5IBzFZ7wiBgKvuGJadfgZ9to9wUGx5Slqn&q=jewellery+shop+picture+400+x+200&sa=X&ved=2ahUKEwiWu_Px9JSRAxUGVqQEHb4cG_cQtKgLegQIFhAB&biw=1280&bih=632&dpr=1.5#vhid=zXIFgyvJ42UBXM&vssid=mosaic');">
+                <h3>Jewelry Shop Management System</h3>
+                <p>Developed a web application to manage inventory, sales, and billing for a jewelry shop.</p>
+            </div>
+            <div class="project-card" style="background-image:url('https://www.google.com/search?q=nutirtion+image+400+x+200&sca_esv=72036be1bbdfeeb3&udm=2&biw=1280&bih=632&sxsrf=AE3TifOCZxT_WLSB4a2uC7VMR6rrITaEVA%3A1764335232699&ei=gJ4paaCjKs_JnsEP06at8Qg&ved=0ahUKEwig47z29JSRAxXPpCcCHVNTK44Q4dUDCBI&uact=5&oq=nutirtion+image+400+x+200&gs_lp=Egtnd3Mtd2l6LWltZyIZbnV0aXJ0aW9uIGltYWdlIDQwMCB4IDIwMEjyelCvBVjDeHACeACQAQCYAaYDoAGUMqoBCDItMjMuMi4xuAEDyAEA-AEBmAINoAKpGKgCCsICChAjGCcYyQIY6gLCAgcQIxgnGMkCwgILEAAYgAQYsQMYgwHCAggQABiABBixA8ICDhAAGIAEGLEDGIMBGIoFwgINEAAYgAQYsQMYQxiKBcICChAAGIAEGEMYigXCAgUQABiABMICDBAAGIAEGLEDGAoYC8ICBxAAGIAEGArCAgkQABiABBgKGAuYAxiSBwkyLjAuNy4zLjGgB_9PsgcHMi03LjMuMbgHhBjCBwUyLTcuNsgHdw&sclient=gws-wiz-img#vhid=Afszm5hqvRYWHM&vssid=mosaic');">
+                <h3>Food Delivery for Gym Users</h3>
+                <p>Created a system to deliver high-quality meals to gym users who don’t have access to proper nutrition.</p>
+            </div>
+            <div class="project-card" style="background-image:url('https://www.google.com/search?q=trainer++image+400+x+200&sca_esv=72036be1bbdfeeb3&udm=2&biw=1280&bih=632&sxsrf=AE3TifO8txuj934LxFqCi8Djckb-GLPhDg%3A1764335313056&ei=0Z4pad6IA5vU7M8PhaLToAY&ved=0ahUKEwieteWc9ZSRAxUbKvsDHQXRFGQQ4dUDCBI&uact=5&oq=trainer++image+400+x+200&gs_lp=Egtnd3Mtd2l6LWltZyIYdHJhaW5lciAgaW1hZ2UgNDAwIHggMjAwSKQMUJgEWIwKcAF4AJABAJgBgAKgAZIKqgEDMi02uAEDyAEA-AEBmAIAoAIAmAMAiAYBkgcAoAfbA7IHALgHAMIHAMgHAA&sclient=gws-wiz-img#vhid=mh6AHChgi_C4kM&vssid=mosaic');">
+                <h3>Personal One-to-One Coaching</h3>
+                <p>Developed a platform for personalized coaching, leveraging my Level 3 trainer skills for guidance and training plans.</p>
+            </div>
+        </div>
+    </section>
+
+    <!-- Contact Section -->
+    <section id="contact" class="section">
+        <h2>Contact</h2>
+        <div class="contact-box">
+            <p><strong>Mobile:</strong> 0300-0000000</p>
+
+            <form class="contact-form">
+                <input type="text" placeholder="Your Name">
+                <input type="email" placeholder="Your Email">
+                <textarea placeholder="Your Message"></textarea>
+                <button type="button">Send Message</button>
+            </form>
+        </div>
+    </section>
+
+    <script src="script.js">// DARK / LIGHT TOGGLE
+const body = document.getElementById("body");
+const btn = document.getElementById("themeBtn");
+
+btn.addEventListener("click", () => {
+    body.classList.toggle("light");
+    btn.style.boxShadow = body.classList.contains("light") ? '0 0 20px var(--c5)' : '0 0 20px var(--c1)';
+    setTimeout(()=>{ btn.style.boxShadow=''; },500);
+    btn.textContent = body.classList.contains("light") ? "Dark Mode" : "Light Mode";
+});
+
+// SMOOTH SCROLL, ACTIVE LINK, FADE-IN, HEADER HIDE
+const sections = document.querySelectorAll(".section");
+const navLinks = document.querySelectorAll(".nav-link");
+const header = document.querySelector('header');
+let lastScrollTop = 0;
+
+window.addEventListener("scroll", () => {
+    let scrollTop = window.pageYOffset || document.documentElement.scrollTop;
+
+    // Hide header on scroll down
+    if(scrollTop > lastScrollTop && scrollTop > 100){
+        header.style.top = "-100px"; // hide
+    } else {
+        header.style.top = "0"; // show
+    }
+    lastScrollTop = scrollTop <= 0 ? 0 : scrollTop;
+
+    // Active nav link
+    let current = "";
+    sections.forEach(section => {
+        const sectionTop = section.offsetTop - 140;
+        if(window.pageYOffset >= sectionTop){
+            current = section.getAttribute("id");
+        }
+    });
+
+    navLinks.forEach(link => {
+        link.classList.remove("active");
+        if(link.getAttribute("href") === "#" + current){
+            link.classList.add("active");
+        }
+    });
+
+    // Fade-in sections
+    sections.forEach(section => {
+        const sectionTop = section.getBoundingClientRect().top;
+        if(sectionTop < window.innerHeight - 80){
+            section.classList.add("show");
+        }
+    });
+});
+
+// TYPING ANIMATION IN ABOUT
+const textArray = [" Web Developer.", " Designer.", " Freelancer.", " Trainer."];
+let count = 0;
+let index = 0;
+let currentText = "";
+let letter = "";
+
+function type(){
+    if(count === textArray.length) count =0;
+    currentText=textArray[count];
+    letter=currentText.slice(0,++index);
+    document.getElementById("typing").textContent=letter;
+    if(letter.length===currentText.length){
+        count++;
+        index=0;
+        setTimeout(type,1000);
+    }else{
+        setTimeout(type,150);
+    }
+}
+type();
+
+// HEADER MULTILINGUAL PORTFOLIO ANIMATION
+const headerText = document.getElementById("portfolio-text");
+const words = ["My Portfolio","میرا پورٹ فولیو","پرتفوی من","Mon Portfolio","Mein Portfolio"];
+let hIndex =0;
+let hLetter=0;
+let currentWord="";
+
+function headerType(){
+    if(hIndex===words.length) hIndex=0;
+    currentWord = words[hIndex];
+    headerText.textContent = currentWord.slice(0,++hLetter);
+    if(hLetter===currentWord.length){
+        hIndex++;
+        hLetter=0;
+        setTimeout(headerType,1200);
+    } else{
+        setTimeout(headerType,200);
+    }
+}
+headerType();
+</script>
+</body>
+</html>
